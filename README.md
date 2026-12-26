@@ -3,7 +3,7 @@
 <tr>
 </td>
 </tr>
-<td width="230" align="justify"> <sub><a href="https://fluffle.cc/Gyro">ABOUT</a> <sup>✢</sup> <a href="https://passportdex.com/online">INTERESTS</a></sub>
+<td width="220" align="justify"> <sub><a href="https://fluffle.cc/Gyro">ABOUT</a> <sup>✢</sup> <a href="https://passportdex.com/online">INTERESTS</a></sub>
 
   <img src="https://64.media.tumblr.com/900499dcf1b5b39d0202630b36e4cf21/992fa7e30a19a206-1a/s540x810/b08fc9cf0cc42dd0c13dc0298ff0ed78ed421c91.gifv" alt="Banner" />
 <br>
