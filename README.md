@@ -24,8 +24,10 @@
 <details align="center">
   
 <summary> </summary>
+
+<br>
   
-<sub><sup align="justify">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<a href="https://open.spotify.com/track/3N7sBkVEz4qcj9xRGjkM3r?si=d7zx7Nh1QI2JiBzZrl0X4g&utm_source=copy-link&sci=spotify%3Acard-config%3A2NXodMDIF8WcPGAhwiLDUx">PARKING⠀⠀LOT⠀⠀PIMPIN'</a></sup></sub>
+<sub><sup align="center">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<a href="https://open.spotify.com/track/3N7sBkVEz4qcj9xRGjkM3r?si=d7zx7Nh1QI2JiBzZrl0X4g&utm_source=copy-link&sci=spotify%3Acard-config%3A2NXodMDIF8WcPGAhwiLDUx">PARKING⠀⠀LOT⠀⠀PIMPIN'</a></sup></sub>
 
 <table align="center">
 <tr>
@@ -41,7 +43,7 @@
 </tr>
 </table>
 
-<sup><sub align="justify"> <a href="https://open.spotify.com/track/3N7sBkVEz4qcj9xRGjkM3r?si=d7zx7Nh1QI2JiBzZrl0X4g&utm_source=copy-link&sci=spotify%3Acard-config%3A2NXodMDIF8WcPGAhwiLDUx">WITH⠀⠀MY⠀⠀KINFOLK</a>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </sub></sup>
+<sup><sub align="center"> <a href="https://open.spotify.com/track/3N7sBkVEz4qcj9xRGjkM3r?si=d7zx7Nh1QI2JiBzZrl0X4g&utm_source=copy-link&sci=spotify%3Acard-config%3A2NXodMDIF8WcPGAhwiLDUx">WITH⠀⠀MY⠀⠀KINFOLK</a>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </sub></sup>
 
 </details>
 </div>
