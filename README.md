@@ -15,7 +15,6 @@
 </td>
 </tr>
 </table>
-</div>
 </td>
 </tr>
 </table>
@@ -23,7 +22,7 @@
 
 <details align="center">
   
-<summary align="center"> </summary>
+<summary> </summary>
 
 <br>
 
